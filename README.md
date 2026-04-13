@@ -28,7 +28,7 @@ We implemented a 3-tier architecture:
 ## Tech Stack
 
   Backend: Python (FastAPI)
-  Database: SQLite / PostgreSQL
+  Database: PostgreSQL
   Authentication: JWT (JSON Web Token)
   Tools: VS Code, Postman
 
